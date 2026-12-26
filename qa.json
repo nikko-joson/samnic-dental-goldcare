@@ -1,0 +1,11 @@
+{
+  "name": "goldcare-baliuag",
+  "theme": {"display": "Urbanist", "body": "Atkinson Hyperlegible", "nav": "static-top-bar"},
+  "facts": {"prices": [], "phones": ["0935 300 7621"], "emails": []},
+  "features": [
+    {"name": "reason chooser shows cleaning guide", "page": "/", "steps": [{"click": "button[data-k='clean']"}], "expect": {"text": "I would like to book a cleaning and check-up."}},
+    {"name": "tooth pain shows emergency safety note", "page": "/", "steps": [{"click": "button[data-k='pain']"}], "expect": {"text": "nearest emergency room"}},
+    {"name": "not sure shows check-up guide", "page": "/", "steps": [{"click": "button[data-k='kid']"}, {"click": "button[data-k='unsure']"}], "expect": {"text": "I am not sure what I need."}},
+    {"name": "call button dials the clinic", "page": "/", "steps": [], "expect": {"selector": "a[href='tel:+639353007621']"}}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "display": "Urbanist",
+ "body": "Atkinson Hyperlegible",
+ "bg": "#eff1f1",
+ "accents": [
+  "#c99d3c",
+  "#85620d"
+ ],
+ "nav": "static-top-bar",
+ "radius": "pill",
+ "hero": "h1-right-media-left",
+ "sections": [
+  "light-2col-img",
+  "light-2col-img",
+  "light-2col-text",
+  "light-2col-img",
+  "dark-2col-text"
+ ],
+ "pages": [
+  "/"
+ ],
+ "name": "goldcare-baliuag"
+}

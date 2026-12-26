@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Care Dental Clinic Baliuag | What brings you in today? (concept)</title>
+<meta name="description" content="Concept site for Gold Care Dental Clinic, Baliuag Branch, 2nd Floor, Fuel Hub, T-Square Building, Baliuag City, Bulacan. Open daily 8 AM to 5 PM.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/reception-sm.jpg" as="image" media="(max-width: 900px)">
+<link rel="preload" href="img/reception.jpg" as="image" media="(min-width: 901px)">
+<style>
+@font-face{font-family:"Urbanist";src:url(fonts/urbanist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --bg:#eff1f1;--surface:#ffffff;--soft:#e4e8e8;--ink:#14181b;--mute:#4a5458;--line:#d6dcdc;
+  --gold:#85620d;--gold-fill:#c99d3c;--on-gold:#1a1405;
+  --r-card:18px;--r-pill:999px;
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --shadow:0 24px 60px -30px rgba(20,24,27,.45);
+  --display:"Urbanist",system-ui,sans-serif;--body:"Atkinson Hyperlegible",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1012;--surface:#151a1d;--soft:#1d2327;--ink:#eceae4;--mute:#a9b1b4;--line:#2a3236;
+    --gold:#dcb864;--gold-fill:#d9b560;--on-gold:#17120a;--shadow:0 24px 60px -30px rgba(0,0,0,.8)}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1240px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.04;font-weight:700}
+h2{font-size:clamp(2rem,3.6vw,3.2rem)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:.7rem 1.4rem;border-radius:var(--r-pill);background:var(--gold-fill);color:var(--on-gold);font:700 1rem var(--display);text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),filter .25s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+/* header: static top bar, centered wordmark */
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:72px;gap:1rem}
+.mark{grid-column:2;text-align:center;text-decoration:none;line-height:1}
+.mark b{display:block;font:800 1.5rem var(--display);letter-spacing:-.02em}
+.mark b span{color:var(--gold)}
+.mark small{display:block;margin-top:.25rem;font:600 .7rem var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.links{grid-column:1;grid-row:1;display:flex;gap:1.6rem;font:600 .98rem var(--display)}
+.links a{text-decoration:none;padding:.4rem 0;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.links a:hover{background-size:100% 2px}
+.right{grid-column:3;justify-self:end;display:flex;align-items:center;gap:1rem}
+.status{font:600 .9rem var(--display);color:var(--mute);white-space:nowrap}
+.status i{font-style:normal;color:var(--gold)}
+.menu{display:none}
+
+/* hero */
+.hero{padding:clamp(1.5rem,3vw,2.5rem) 0 clamp(2.5rem,5vw,4rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:stretch;min-height:min(640px,calc(100dvh - 120px))}
+.hero h1{font-size:clamp(2.7rem,5.6vw,5rem);max-width:11ch}
+.hero p.lead{margin-top:1.1rem;max-width:34ch;font-size:1.15rem;color:var(--mute)}
+.hero .copy{display:flex;flex-direction:column;justify-content:center;padding-block:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem;max-width:34rem}
+.chip{min-height:46px;padding:.55rem 1.1rem;border-radius:var(--r-pill);background:var(--surface);color:var(--ink);font:600 1rem var(--display);border:1.5px solid var(--line);cursor:pointer;transition:transform .3s var(--ease),background .25s,border-color .25s,color .25s}
+.chip:hover{border-color:var(--gold);transform:translateY(-2px)}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.photo{order:-1;position:relative;border-radius:var(--r-card);overflow:hidden;min-height:560px;background:var(--soft)}
+.photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 30%}
+.answer{position:absolute;left:1rem;right:1rem;bottom:1rem;background:var(--surface);color:var(--ink);border-radius:var(--r-card);padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:opacity .25s var(--ease),transform .25s var(--ease)}
+.answer.swap{opacity:0;transform:translateY(8px)}
+.answer h2{font-size:1.35rem;margin-bottom:.5rem}
+.answer dl{display:grid;gap:.45rem;font-size:.98rem;line-height:1.45}
+.answer dt{font:700 .78rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.answer dd{color:var(--ink)}
+.answer .say{margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line);font-size:.98rem}
+.answer .say q{font-weight:700;quotes:"\201C" "\201D"}
+.answer .warn{margin-top:.6rem;font-size:.9rem;color:var(--mute)}
+.answer .fine{margin-top:.6rem;font-size:.82rem;color:var(--mute)}
+
+/* clinic: asymmetric bento, exactly 3 cells */
+.clinic{padding:clamp(3rem,7vw,6rem) 0}
+.clinic h2{max-width:20ch}
+.clinic .intro{margin-top:1rem;max-width:52ch;color:var(--mute)}
+.bento{margin-top:2.2rem;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto auto;gap:1rem}
+.cell{border-radius:var(--r-card);overflow:hidden;position:relative}
+.c-room{grid-column:span 7;grid-row:span 2;min-height:420px}
+.c-tray{grid-column:span 5;min-height:230px}
+.c-open{grid-column:span 5;background:var(--gold-fill);color:var(--on-gold);padding:1.6rem;display:flex;flex-direction:column;justify-content:flex-end}
+.cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c-open b{font:800 clamp(2rem,3.4vw,3rem)/1 var(--display);letter-spacing:-.02em}
+.c-open span{margin-top:.5rem;font-size:1rem}
+
+/* first visit: sticky title + vertical flow */
+.visit{padding:clamp(3rem,7vw,6rem) 0;background:var(--surface);border-block:1px solid var(--line)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,6rem)}
+.visit .sticky{position:sticky;top:2rem;align-self:start}
+.visit .sticky p{margin-top:1rem;color:var(--mute);max-width:36ch}
+.flow{list-style:none;padding:0;border-left:2px solid var(--line);margin-left:.4rem}
+.flow li{position:relative;padding:0 0 2.4rem 2rem}
+.flow li:last-child{padding-bottom:0}
+.flow li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--gold-fill)}
+.flow h3{font-size:1.6rem}
+.flow p{margin-top:.4rem;color:var(--mute);max-width:46ch}
+
+/* reviews: portrait + quote */
+.words{padding:clamp(3rem,7vw,6rem) 0}
+.words .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(1.5rem,5vw,5rem);align-items:center}
+.words figure.p{border-radius:var(--r-card);overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
+.words figure.p img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+blockquote{font:700 clamp(1.7rem,3.2vw,2.8rem)/1.15 var(--display);letter-spacing:-.015em;max-width:24ch;quotes:"\201C" "\201D"}
+blockquote::before{content:open-quote}blockquote::after{content:close-quote}
+.who{margin-top:1.2rem;color:var(--mute)}
+.who strong{color:var(--ink)}
+.second{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line);max-width:46ch}
+.second p{font-size:1.1rem}
+.rating{display:inline-flex;align-items:baseline;gap:.6rem;margin-top:1.6rem;font:700 1rem var(--display)}
+.rating b{font-size:2.6rem;line-height:1;color:var(--gold)}
+
+/* find us */
+.find{padding:clamp(3rem,7vw,6rem) 0;background:var(--ink);color:var(--bg)}
+.find .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,6vw,5rem)}
+.find h2{max-width:14ch}
+.find address{font-style:normal;margin-top:1.2rem;font-size:1.25rem;max-width:30ch}
+.find .tel{display:inline-block;margin-top:1.4rem;font:800 clamp(2rem,4vw,3.2rem) var(--display);letter-spacing:-.02em;text-decoration:none;color:var(--gold-fill)}
+.find .tel:hover{text-decoration:underline;text-underline-offset:6px}
+.facts{display:grid;gap:1.4rem;align-content:start}
+.facts div{padding-bottom:1.2rem}
+.facts div+div{border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent);padding-top:1.2rem}
+.facts dt{font:700 .8rem var(--display);letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.facts dd{margin-top:.3rem;font-size:1.15rem}
+.facts a.txt{text-underline-offset:4px}
+.find .btn{margin-top:1.6rem}
+.find .btn.line{color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media (prefers-color-scheme:dark){.find{background:#0a0c0d;border-top:1px solid var(--line)}.find{color:var(--ink)}.facts div+div{border-color:var(--line)}}
+
+footer{padding:1.6rem 0 2.2rem;font-size:.9rem;color:var(--mute)}
+footer p+p{margin-top:.3rem}
+
+/* motion: motivated reveals only, honors reduced motion */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .answer,.chip,.btn{transition:none}
+}
+
+@media (max-width:900px){
+  .top .wrap{grid-template-columns:1fr auto;min-height:64px}
+  .mark{grid-column:1;text-align:left}
+  .links,.status{display:none}
+  .right{grid-column:2}
+  .menu{display:block;position:relative}
+  .menu summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;display:grid;place-items:center;font:700 .95rem var(--display);padding:0 .6rem}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu nav{position:absolute;right:0;top:100%;z-index:5;min-width:190px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.5rem;box-shadow:var(--shadow);display:grid}
+  .menu nav a{padding:.75rem .9rem;text-decoration:none;font:600 1rem var(--display);border-radius:10px}
+  .menu nav a:active{background:var(--soft)}
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .hero h1{max-width:12ch}
+  .photo{order:0;min-height:0;display:flex;flex-direction:column}
+  .photo>img{position:static;height:230px;object-position:58% 30%}
+  .answer{position:static;margin:.8rem;box-shadow:none;border:1px solid var(--line)}
+  .bento{grid-template-columns:1fr}
+  .c-room,.c-tray,.c-open{grid-column:auto;grid-row:auto}
+  .c-room{min-height:260px}.c-tray{min-height:200px}.c-open{min-height:160px}
+  .visit .wrap,.words .wrap,.find .wrap{grid-template-columns:1fr}
+  .visit .sticky{position:static}
+  .words figure.p{aspect-ratio:4/3;max-height:320px}
+  .btn{width:100%;justify-content:center}
+  .right .btn{width:auto;padding:.6rem 1rem;min-height:44px}
+}
+@media (max-width:420px){.right .btn{font-size:.9rem;padding:.55rem .85rem}.mark b{font-size:1.25rem}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav class="links" aria-label="Main">
+      <a href="#clinic">The clinic</a>
+      <a href="#visit">First visit</a>
+      <a href="#find">Find us</a>
+    </nav>
+    <a class="mark" href="#top" aria-label="Gold Care Dental Clinic, Baliuag Branch"><b>Gold <span>Care</span></b><small>Dental Clinic, Baliuag</small></a>
+    <div class="right">
+      <span class="status" id="status" aria-live="polite">Open daily 8 AM to 5 PM</span>
+      <a class="btn" href="tel:+639353007621">Call the clinic</a>
+      <details class="menu"><summary>Menu</summary><nav aria-label="Mobile"><a href="#clinic">The clinic</a><a href="#visit">First visit</a><a href="#find">Find us</a></nav></details>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h">
+  <div class="wrap">
+    <div class="copy">
+      <h1 id="h">What brings you in today?</h1>
+      <p class="lead">Pick a reason and see how a visit at Gold Care usually goes.</p>
+      <div class="chips" role="group" aria-label="Reason for your visit">
+        <button class="chip" type="button" data-k="pain" aria-pressed="false">Tooth pain</button>
+        <button class="chip" type="button" data-k="clean" aria-pressed="false">Cleaning and check-up</button>
+        <button class="chip" type="button" data-k="braces" aria-pressed="false">Braces</button>
+        <button class="chip" type="button" data-k="missing" aria-pressed="false">Missing tooth</button>
+        <button class="chip" type="button" data-k="kid" aria-pressed="false">My child</button>
+        <button class="chip" type="button" data-k="white" aria-pressed="false">Whiter smile</button>
+        <button class="chip" type="button" data-k="unsure" aria-pressed="false">Not sure</button>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="img/reception.jpg" srcset="img/reception-sm.jpg 900w, img/reception.jpg 1800w" sizes="(max-width:900px) 100vw, 50vw" width="1800" height="1013" alt="Bright dental clinic reception with a white marble wall and a gold tooth sign" fetchpriority="high">
+      <div class="answer" id="answer" aria-live="polite">
+        <h2 id="a-title">Start with a check-up and a talk</h2>
+        <dl>
+          <div><dt>What happens</dt><dd id="a-what">The dentist looks, listens and explains before anything is done.</dd></div>
+          <div><dt>Bring</dt><dd id="a-bring">Your questions, and any past dental records you have.</dd></div>
+        </dl>
+        <p class="say" id="a-say"><span>Choose a reason to see what to tell the front desk.</span></p>
+        <p class="fine">Sample guide. The dentist decides after examining you, and the clinic confirms which services it offers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="clinic" id="clinic" aria-labelledby="c-h">
+  <div class="wrap">
+    <h2 id="c-h" class="rv">Second floor, Fuel Hub, T&#8209;Square&nbsp;Building.</h2>
+    <p class="intro rv">The fifth Gold Care branch, now open in Baliuag City, Bulacan, on B.S. Aquino Avenue.</p>
+    <div class="bento">
+      <figure class="cell c-room rv"><img src="img/room.jpg" srcset="img/room-sm.jpg 700w, img/room.jpg 1400w" sizes="(max-width:900px) 100vw, 58vw" width="1400" height="788" loading="lazy" alt="A bright, white treatment room with a dental chair and a window"></figure>
+      <figure class="cell c-tray rv"><img src="img/tray.jpg" srcset="img/tray-sm.jpg 600w, img/tray.jpg 1200w" sizes="(max-width:900px) 100vw, 40vw" width="1200" height="675" loading="lazy" alt="Clean dental instruments on a gold tray over white marble"></figure>
+      <div class="cell c-open rv"><b>Every day, 8&nbsp;AM to 5&nbsp;PM</b><span>Holiday hours can differ. Check the Facebook page before you go.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="v-h">
+  <div class="wrap">
+    <div class="sticky rv">
+      <h2 id="v-h">How a first visit goes.</h2>
+      <p>A typical flow. The clinic confirms the details when you call.</p>
+    </div>
+    <ol class="flow">
+      <li class="rv"><h3>Call or message</h3><p>Tell the front desk why you are coming. Use the sentence from the guide above if it helps.</p></li>
+      <li class="rv"><h3>Come up to the second floor</h3><p>Look for the T-Square Building on B.S. Aquino Avenue. The clinic is on the second floor, in Fuel Hub.</p></li>
+      <li class="rv"><h3>Talk, then check</h3><p>The dentist asks about your teeth and health, then examines you and explains what was found.</p></li>
+      <li class="rv"><h3>Decide together</h3><p>You hear the options and the order of steps before any treatment starts.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="words" aria-labelledby="w-h">
+  <div class="wrap">
+    <figure class="p rv"><img src="img/smile.jpg" srcset="img/smile-sm.jpg 450w, img/smile.jpg 900w" sizes="(max-width:900px) 100vw, 30vw" width="900" height="1600" loading="lazy" alt="A smiling patient seated in a bright dental clinic"></figure>
+    <div class="rv">
+      <h2 id="w-h" class="sr" style="position:absolute;left:-9999px">What patients say</h2>
+      <blockquote>The doctor is so approachable and helpful, and they are really detailed in telling you what needs to be done.</blockquote>
+      <p class="who"><strong>Rovic Mae B.</strong>, Google review, translated from Filipino</p>
+      <div class="second"><p>Very accommodating and responsive ang mga staff.</p><p class="who"><strong>Emmae P.</strong>, recommended on Facebook</p></div>
+      <p class="rating"><b>5.0</b> from 2 Google reviews</p>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="find" aria-labelledby="f-h">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="f-h">Come in for a visit.</h2>
+      <address>2nd Floor, Fuel Hub, T-Square Building, 125 B.S. Aquino Avenue, Barangay Tangos, Baliuag City, Bulacan</address>
+      <a class="tel" href="tel:+639353007621">0935 300 7621</a><br>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=14.9651436,120.8964017" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <dl class="facts rv">
+      <div><dt>Hours</dt><dd id="hours">Every day, 8 AM to 5 PM</dd></div>
+      <div><dt>Plus code</dt><dd>XV8W+3H Baliwag, Bulacan</dd></div>
+      <div><dt>Online</dt><dd><a class="txt" href="https://www.facebook.com/profile.php?id=61585007513554" target="_blank" rel="noopener">Facebook page</a> for schedule updates and messages</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Concept site by Samnic Digital. This is not the clinic's official website.</p>
+    <p>Photos are AI-generated samples. Details come from the clinic's Facebook page and Google listing, read 26 Dec 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var G={
+    pain:{t:"Tooth pain",w:"Tell the front desk where it hurts and for how long. The dentist examines you first, then explains the options.",b:"Any medicines you take, and past dental records if you have them.",s:"I have tooth pain and I would like to be seen.",x:"Swelling in the face, fever or trouble breathing: go to the nearest emergency room first."},
+    clean:{t:"Cleaning and check-up",w:"The dentist looks at your teeth and gums, then cleans them if it is needed.",b:"The date of your last dental visit, if you remember it.",s:"I would like to book a cleaning and check-up."},
+    braces:{t:"Braces",w:"A consultation to see whether braces suit you and what the steps would be.",b:"Your questions about timing, and a photo of your smile if you like.",s:"I would like a consultation about braces."},
+    missing:{t:"Missing tooth",w:"An exam first, then a talk about the ways to replace the tooth.",b:"Any X-rays or records from another dentist.",s:"I have a missing tooth and I would like to ask about options."},
+    kid:{t:"A first visit for your child",w:"A gentle first visit. The dentist says hello, takes a look and explains in simple words.",b:"A comfort toy, and your child's questions.",s:"I would like to book a dental visit for my child."},
+    white:{t:"A whiter smile",w:"An exam first, to see whether your teeth and gums are ready for it.",b:"Your questions about what suits you.",s:"I would like to ask about whitening."},
+    unsure:{t:"Start with a check-up and a talk",w:"The dentist looks, listens and explains before anything is done.",b:"Your questions, and any past dental records you have.",s:"I am not sure what I need. I would like a check-up."}
+  };
+  var box=document.getElementById('answer'),chips=[].slice.call(document.querySelectorAll('.chip'));
+  var T=document.getElementById('a-title'),W=document.getElementById('a-what'),B=document.getElementById('a-bring'),S=document.getElementById('a-say');
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function show(k){
+    var g=G[k];if(!g)return;
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k?'true':'false')});
+    function fill(){
+      T.textContent=g.t;W.textContent=g.w;B.textContent=g.b;
+      S.innerHTML='Say at the front desk: <q></q>';S.querySelector('q').textContent=g.s;
+      var old=box.querySelector('.warn');if(old)old.remove();
+      if(g.x){var p=document.createElement('p');p.className='warn';p.textContent=g.x;S.insertAdjacentElement('afterend',p)}
+    }
+    if(reduce){fill();return}
+    box.classList.add('swap');setTimeout(function(){fill();box.classList.remove('swap')},180);
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.k)})});
+
+  // live open status in Manila time
+  function status(){
+    var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Manila',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var h=+parts.find(function(p){return p.type==='hour'}).value%24,m=+parts.find(function(p){return p.type==='minute'}).value;
+    var mins=h*60+m,open=mins>=480&&mins<1020,el=document.getElementById('status');
+    el.innerHTML=open?'<i>Open now</i>, until 5 PM':'Closed now, opens 8 AM';
+  }
+  status();setInterval(status,60000);
+
+  // reveals
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if(!('IntersectionObserver' in window)||reduce){rv.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  rv.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
